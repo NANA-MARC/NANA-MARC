@@ -166,11 +166,14 @@ Contributing to communication activities, promotional content, visual creation, 
 
 ---
 
+
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=NANA-MARC&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=NANA-MARC\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165" alt="GitHub statistics" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=NANA-MARC&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=NANA-MARC\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" alt="Most used languages" /> \</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=NANA-MARC&show_icons=true&theme=tokyonight&hide_border=true)
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=NANA-MARC&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=NANA-MARC\&theme=tokyonight\&hide_border=true)" alt="GitHub contribution streak" /> \</p>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=NANA-MARC&layout=compact&theme=tokyonight&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=NANA-MARC&theme=tokyonight&hide_border=true)
 
 ---
 
@@ -187,8 +190,12 @@ I'm always open to connecting with developers, entrepreneurs, collaborating on i
 
 ---
 
-\<p align="center">
-&#x20; \<i>"Great things are built one line of code at a time."\</i>
-&#x20; \<br/>
-&#x20; \<b>Keep learning. Keep building. Keep innovating. 🚀\</b>
-\</p>
+
+---
+
+<p align="center">
+  "Great things are built one line of code at a time."
+
+  **Keep learning. Keep building. Keep innovating. 🚀**
+</p>
+
