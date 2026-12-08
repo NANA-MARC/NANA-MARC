@@ -165,6 +165,15 @@ Contributing to communication activities, promotional content, visual creation, 
 
 ---
 
+---
+
+## 🌍 Community
+
+### 🇧🇫 GitHub Ranking — Burkina Faso
+
+[![Burkina Faso GitHub Ranking](https://user-badge.committers.top/burkina_faso/NANA-MARC.svg)](https://user-badge.committers.top/burkina_faso/NANA-MARC)
+
+
 
 ## 📊 GitHub Statistics
 
