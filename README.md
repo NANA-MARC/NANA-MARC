@@ -82,7 +82,6 @@ A project focused on modernizing library management through a digital platform.
 
 **Technologies:** React, JavaScript, Vite, Node.js, Express, MongoDB.
 
-🔗 [Official project repository](https://github.com/CodersPro1234/LibraFlow-officiel)
 
 ### 🏢 SahelysAgents
 
